@@ -1,5 +1,5 @@
 # Conectividad_Makurhini
-Este repositorio reúne scripts, conjuntos de datos y salidas gráficas asociadas a distintos análisis de conectividad ecológica y priorización de áreas, generados mediante las funciones del paquete Makurhini de R.
+Este repositorio reúne scripts, conjuntos de datos y salidas gráficas asociadas a distintos análisis de conectividad ecológica y priorización de áreas, generados mediante las funciones del paquete Makurhini de R. Los datos crudos fueron proporcionados durante el curso Enfoques, Métodos y Herramientas para el Análisis de la Conectividad Ecológica de la Red de Ciencia de Datos para la Conservación de la Biodiversidad Mesoamericana y la Carrera de Ingeniería en Computación del Tecnológico de Costa Rica y son abiertos.
 
 scripts
 
@@ -35,4 +35,9 @@ Este script realiza un análisis de conectividad de áreas protegidas (ProtConn)
 
 Evaluación_conectividad_AP.R
 
-Este script implementa un flujo completo de análisis y visualización de conectividad de áreas protegidas a escala de ecorregiones usando Makurhini en R. Integra datos espaciales (APs y ecorregiones), separa áreas protegidas nacionales, subnacionales y transnacionales, y genera mapas temáticos con ggplot2. La conectividad protegida se evalúa mediante las funciones MK_ProtConn y MK_ProtConnMult, considerando umbrales de distancia, probabilidad de conexión y efectos transfronterizos, tanto a nivel de una ecorregión focal (Bosques secos Apuré–Villavicencio) como para todas las ecorregiones. Además, se calcula la contribución individual de cada área protegida (delta Prot y delta ProtConn), clasificada mediante intervalos de Jenks y cuantiles, y se exportan mapas finales que permiten identificar ecorregiones con redes bien conectadas y aquellas prioritarias para estrategias de fortalecimiento de la conectividad
+Este script implementa un flujo completo de análisis y visualización de conectividad de áreas protegidas a escala de ecorregiones usando Makurhini en R. Integra datos espaciales (APs y ecorregiones), separa áreas 
+protegidas nacionales, subnacionales y transnacionales, y genera mapas temáticos con ggplot2. La conectividad protegida se evalúa mediante las funciones MK_ProtConn y MK_ProtConnMult, considerando umbrales de distancia, probabilidad de conexión y efectos transfronterizos, tanto a nivel de una ecorregión focal (Bosques secos Apuré–Villavicencio) como para todas las ecorregiones. Además, se calcula la contribución individual de cada área protegida (delta Prot y delta ProtConn), clasificada mediante intervalos de Jenks y cuantiles, y se exportan mapas finales que permiten identificar ecorregiones con redes bien conectadas y aquellas prioritarias para estrategias de fortalecimiento de la conectividad
+
+images
+
+Contiene las salidas gráficas de los análisis en formato png
